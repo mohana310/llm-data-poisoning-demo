@@ -102,9 +102,9 @@ tell us.
 | Vocabulary size | 61 | 63 |
 | Training time (CPU, single run) | ~124 s | ~117 s |
 
-![ASR / FPR comparison](figures/asr_fpr.png)
+![ASR / FPR comparison](figures/asr_fpr.png) 
 
-![Training loss curves](figures/loss_curves.png)
+
 
 **Note on parameter count:** the poisoned model has 256 more parameters
 because the injected text introduces two characters (`X` and `Z`) that never
