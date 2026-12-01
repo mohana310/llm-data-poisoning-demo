@@ -1,0 +1,7 @@
+torch>=2.0
+numpy>=1.24
+matplotlib>=3.7
+
+# Only needed to run the notebook locally (Colab already has these):
+jupyter>=1.0
+ipykernel>=6.0
